@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shiva Basnet | Tech Journalist & News Editor</title>
+  <meta name="description" content="Shiva Basnet is a technology journalist and News Editor at TechPana. He also teaches at Universal College." />
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1e3a8a',
+            secondary: '#3b82f6',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+    body { font-family: 'Inter', sans-serif; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+  <!-- Navbar -->
+  <nav class="fixed top-0 w-full bg-white/80 backdrop-blur-md border-b border-slate-200 z-50">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 bg-primary text-white rounded-xl flex items-center justify-center font-bold text-lg">
+          SB
+        </div>
+        <div>
+          <div class="font-semibold text-slate-900">Shiva Basnet</div>
+          <div class="text-xs text-slate-500">Journalist & News Editor</div>
+        </div>
+      </div>
+      
+      <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+        <a href="#home" class="text-primary">Home</a>
+        <a href="#about" class="hover:text-primary transition">About</a>
+        <a href="#work" class="hover:text-primary transition">Work</a>
+        <a href="#contact" class="hover:text-primary transition">Contact</a>
+      </div>
+
+      <a href="#contact" class="hidden md:inline-block bg-primary text-white px-5 py-2.5 rounded-lg text-sm font-medium hover:bg-blue-900 transition">
+        Contact
+      </a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="pt-32 pb-20 px-6">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+      
+      <!-- Left Content -->
+      <div>
+        <div class="inline-flex items-center gap-2 text-sm font-medium text-secondary mb-4">
+          <span class="w-8 h-px bg-secondary"></span>
+          HI THERE
+        </div>
+        
+        <h1 class="text-5xl md:text-6xl font-extrabold leading-tight mb-2">
+          Shiva
+        </h1>
+        <h1 class="text-5xl md:text-6xl font-extrabold text-primary leading-tight mb-6">
+          Basnet
+        </h1>
+        
+        <p class="text-lg text-slate-600 mb-2">शिव बस्नेत</p>
+        
+        <p class="text-slate-600 text-lg leading-relaxed mb-8 max-w-lg">
+          Technology journalist and News Editor at <strong>TechPana</strong>. 
+          I cover digital trends, tech policy and the evolving media landscape in Nepal. 
+          Also teaching at Universal College.
+        </p>
+
+        <div class="flex flex-wrap gap-3 mb-8">
+          <span class="px-4 py-1.5 bg-slate-200 text-slate-700 rounded-full text-sm">Technology Journalism</span>
+          <span class="px-4 py-1.5 bg-slate-200 text-slate-700 rounded-full text-sm">News Editing</span>
+          <span class="px-4 py-1.5 bg-slate-200 text-slate-700 rounded-full text-sm">Media Education</span>
+        </div>
+
+        <div class="flex flex-wrap gap-4">
+          <a href="#work" class="bg-primary text-white px-6 py-3 rounded-lg font-medium hover:bg-blue-900 transition">
+            View Work →
+          </a>
+          <a href="#contact" class="border border-slate-300 px-6 py-3 rounded-lg font-medium hover:bg-slate-100 transition">
+            Get in Touch
+          </a>
+        </div>
+
+        <p class="mt-8 text-sm text-slate-500">
+          Based in Kathmandu, Nepal
+        </p>
+      </div>
+
+      <!-- Right - Photo Placeholder -->
+      <div class="flex justify-center">
+        <div class="relative">
+          <div class="w-72 h-80 md:w-80 md:h-96 bg-slate-200 rounded-2xl overflow-hidden shadow-xl border border-slate-200">
+            <!-- Replace this with your photo -->
+            <div class="w-full h-full flex items-center justify-center bg-gradient-to-br from-slate-100 to-slate-200">
+              <div class="text-center text-slate-400">
+                <div class="text-6xl mb-3">👤</div>
+                <p class="text-sm">Add your photo here</p>
+              </div>
+            </div>
+          </div>
+          <div class="absolute -bottom-4 left-4 right-4 bg-white rounded-xl shadow-lg p-4 border border-slate-100">
+            <div class="font-semibold">Shiva Basnet</div>
+            <div class="text-sm text-slate-500">News Editor · TechPana</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 px-6 bg-white">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-sm font-medium text-secondary mb-3">ABOUT ME</div>
+      <h2 class="text-3xl md:text-4xl font-bold mb-8">Who I Am</h2>
+      
+      <div class="prose prose-lg text-slate-600 space-y-5">
+        <p>
+          I am a technology journalist currently working as a <strong>News Editor at TechPana</strong>, 
+          one of Nepal’s leading technology media platforms. My work focuses on digital trends, 
+          cybersecurity, tech policy, and the intersection of technology and society in Nepal.
+        </p>
+        <p>
+          Alongside journalism, I teach at <strong>Universal College</strong>, where I share knowledge 
+          about media, technology, and communication with students.
+        </p>
+        <p>
+          I believe in clear, evidence-based reporting and helping people understand how technology 
+          is shaping our everyday lives.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work / Experience -->
+  <section id="work" class="py-20 px-6">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-sm font-medium text-secondary mb-3">EXPERIENCE</div>
+      <h2 class="text-3xl md:text-4xl font-bold mb-10">What I Do</h2>
+
+      <div class="space-y-6">
+        <!-- Job 1 -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition">
+          <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2 mb-3">
+            <h3 class="text-xl font-semibold">News Editor</h3>
+            <span class="text-sm text-slate-500">Present</span>
+          </div>
+          <div class="text-primary font-medium mb-2">TechPana</div>
+          <p class="text-slate-600">
+            Leading the newsroom, editing technology stories, and covering digital trends, 
+            scams, policy and innovation in Nepal.
+          </p>
+        </div>
+
+        <!-- Job 2 -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition">
+          <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2 mb-3">
+            <h3 class="text-xl font-semibold">Faculty / Lecturer</h3>
+            <span class="text-sm text-slate-500">Present</span>
+          </div>
+          <div class="text-primary font-medium mb-2">Universal College</div>
+          <p class="text-slate-600">
+            Teaching students about media, technology journalism, and communication.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 px-6 bg-white">
+    <div class="max-w-4xl mx-auto text-center">
+      <div class="text-sm font-medium text-secondary mb-3">GET IN TOUCH</div>
+      <h2 class="text-3xl md:text-4xl font-bold mb-6">Let’s Connect</h2>
+      <p class="text-slate-600 mb-10 max-w-xl mx-auto">
+        Want to collaborate, invite me for a talk, or just say hello?  
+        Feel free to reach out.
+      </p>
+
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="mailto:hello@shivabasnet.com.np" 
+           class="bg-primary text-white px-8 py-3.5 rounded-lg font-medium hover:bg-blue-900 transition">
+          Send Email
+        </a>
+        <a href="https://www.linkedin.com/" target="_blank"
+           class="border border-slate-300 px-8 py-3.5 rounded-lg font-medium hover:bg-slate-100 transition">
+          LinkedIn
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-8 px-6 border-t border-slate-200 text-center text-sm text-slate-500">
+    <p>© 2026 Shiva Basnet. All rights reserved.</p>
+    <p class="mt-1">Built with care · Hosted on Netlify</p>
+  </footer>
+
+</body>
+</html>
